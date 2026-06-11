@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>测试电影API</title>
+  <script src="https://cdn.jsdelivr.net/npm/axios@1.6.2/dist/axios.min.js"></script>
+</head>
+<body>
+  <h1>测试电影API</h1>
+  <div id="result"></div>
+  <button onclick="testMoviesAPI()">测试电影API</button>
+
+  <script>
+    async function testMoviesAPI() {
+      const resultDiv = document.getElementById('result');
+      resultDiv.innerHTML = '加载中...';
+
+      try {
+        const response = await axios.get('http://localhost:8001/api/movies');
+        console.log('响应:', response);
+        resultDiv.innerHTML = `<pre>${JSON.stringify(response.data, null, 2)}</pre>`;
+      } catch (error) {
+        console.error('错误:', error);
+        resultDiv.innerHTML = `错误: ${error.message}`;
+      }
+    }
+  </script>
+</body>
+</html>

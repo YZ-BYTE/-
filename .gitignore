@@ -1,0 +1,46 @@
+.git/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+.vite/
+
+# Build output
+dist/
+build/
+
+# Environment files
+.env
+.env.*
+
+# Logs
+*.log
+backend_log.txt
+api_result.txt
+network_result.txt
+test_output.txt
+test_result.txt
+final_result.txt
+top250_test.txt
+
+# Local databases and caches
+*.db
+*.sqlite
+*.sqlite3
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.trae/
+
+# Local temp scripts
+backend/_tmp_*.py
